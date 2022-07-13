@@ -1,4 +1,3 @@
-
 let的hoisting，不让在声明之前使用，所以会报错
 ```javascript 
    console.log(fruit);
@@ -238,7 +237,7 @@ console.log(newFruit);  //{color: 'green', name: 'apple'}
     * lexical scope: 词法作用域，foo在写下的时候，就决定了会去取全局变量 number = 1;
     * 是在写下时候的变量去获取，书写上级作用域，而不是执行时去寻找，执行上级作用域（不是执行上级作用域）；
 
-a function was passed to another function as param
+1. a function was passed to another function as param
 ```javascript
  // we normally don't write this code 
  const number =1; // 这里不定义，会报错，变量未声明 -Uncaught ReferenceError: number is not defined
@@ -251,7 +250,11 @@ a function was passed to another function as param
   }
   bar(foo); //1
 ```
-a function was returned by another function 
+#### 如何定义全局变量
+ * 开一个单独的文件，文件里面列出来全局变量，全局变量会和环境变量（程序运行的环境） 混合在一起。
+ * 有时候会从环境变量读取出来，作为全局变量 
+ * 提取出来，单独放一个文件里面
+2. a function was returned by another function 
 ```javascript
 function foo(){
   const number = 1;
