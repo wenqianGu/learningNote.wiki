@@ -29,21 +29,21 @@
     fruit = 'grape';
     console.log(fruit) // grape
 ```
-###Hoisting
+### Hoisting
 * 企业级开发的时候，在文件头部写主要逻辑 - 调用foo()；下面写function foo(a,b);
 * 此处涉及到变量提升；
 ```javascript
     console.log(fruit); // undefined 变量声明会被提升到头部，但是赋值并不会
     var fruit = 'apple';
 ```
-###equals 
+### equals 
     * equals is similar to Hoisting section code, the JS hosit the variable declartion to the header section. 
 ```javascript
     var fruit;
     console.log(fruit); // undefined 
     fruit = 'apple'; 
 ```
-###Problem
+### Problem
 * 以前的开发javascript， 会有不同的文件，按照文件的方式一个个导入到现在的页面上；
 * 不同的开发者可能会修改同一个变量 fruit
 * 如果是不同的文件，没办法保证所有文件的变量名不重复
@@ -57,8 +57,8 @@
     console.log (fruit); // pear
 ```
 
-##let
-###Scope
+## let
+### Scope
 * const obj = {} 不构成一个块级作用域
 *Let is block scoped. A block is a chunk of code wrapped by currly brackets {}
 for example : 
@@ -82,22 +82,22 @@ for example :
     fruit = 'grape';
     console.log(fruit) // grape
 ```
-####Hoisting
+#### Hoisting
 * Different to var, let is hoisted, but the variable is not initialized. 
 ```javascript
   console.log(fruit); //ReferenceError: Cannot access 'fruit' before initialization
   let fruit = 'apple';
 ```
-##const
+## const
 * Scope and the hoisting is the same as let
-####Re-declare
+#### Re-declare
 ```javascript
   const fruit = 'apple'
    // const fruit ='pear'; // SyntaxError: Identifier 'fruit' has already been declared
   fruit = 'grape'; //TypeError: Assignment to constant variable.
   console.log(fruit);
 ```
-####Update
+#### Update
 * value vs reference
 * Pass by reference or pass by value 【普通变量，传递value 函数只是对传入的value做操作，并不改变传入的variable本身的值】
 * 在没有改变地址的指向的时候，可以改变地址里面 的值 fruit.color 
@@ -152,8 +152,8 @@ for example :
     }
 ```
 
-####Note 
-######var let const 的选择
+#### Note 
+###### var let const 的选择
   * 完全不用var
     * 开发使用的是Es6之后的语法，但是浏览器可能不是100%理解，
       * 代码转译，方便支持所有浏览器，需要使用Babel
