@@ -154,3 +154,11 @@ server.listen(8888);
   * 优点2： 可能会有特别长的命令
     * nodemon --restart-on-save index.js ->用简单指令执行这段长指令
   * 优点3：常见的命令有一些具体的参数
+
+## nodemon
+* 服务器端文件修改的时候，要重新手动重启 service，否则修改的文件不生效
+* nodemon可以帮助我们做这件事情
+   * 当服务器有文件被修改的时候，重新启动service
+* 问题：需要全局安装nodemon -> npm i nodemon -g -D
+   * 或者使用 npx nodemon 
+   * 或者 写在 package.json的文件的-> scripts里面 -> "start":"nodemon index.js"，通过 npm start 启动service 
